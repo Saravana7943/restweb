@@ -1,0 +1,131 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    overflow: hidden;
+}
+
+
+/* FULL SCREEN BACKGROUND IMAGE */
+
+.main-theme {
+    width: 100%;
+    height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.30),
+            rgba(0, 0, 0, 0.30)
+        ),
+        url("MAIN THEME.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+
+/* TOP LEFT BRAND NAME */
+
+.brand {
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    text-align: left;
+}
+
+.brand h1 {
+    color: #E8AE55;
+    font-size: 42px;
+    letter-spacing: 6px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    color: #FFF1D0;
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    font-weight: normal;
+}
+
+
+/* TOP RIGHT HORIZONTAL NAVIGATION */
+
+.navbar {
+    position: absolute;
+    top: 45px;
+    right: 50px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: #FFF1D0;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #E8AE55;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .brand {
+        top: 25px;
+        left: 20px;
+    }
+
+    .brand h1 {
+        font-size: 28px;
+    }
+
+    .brand h2 {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .navbar {
+        top: 110px;
+        left: 20px;
+        right: 20px;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+}
+footer {
+    width: 100%;
+    background-color: rgba(20, 15, 10, 0.95);
+    color: #E8AE55;
+    text-align: center;
+    padding: 15px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-top: 1px solid #E8AE55;
+}

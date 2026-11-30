@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: white;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("MAIN THEME.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.brand h1 {
+    color: #E8AE55;
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+.brand p {
+    color: #FFF1D0;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #FFF1D0;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #E8AE55;
+}
+
+.section-title {
+    text-align: center;
+    color: #E8AE55;
+    letter-spacing: 3px;
+    margin: 45px 0 30px;
+}
+
+.country-container {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 25px;
+    padding: 20px;
+    overflow-x: auto;
+    align-items: stretch;
+}
+
+.country-card {
+    width: 320px;
+    min-width: 320px;
+    background: rgba(20, 15, 10, 0.88);
+    border: 2px solid #E8AE55;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+}
+
+.country-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.country-info {
+    padding: 22px;
+}
+
+.country-info h2 {
+    color: #E8AE55;
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.country-info p {
+    color: #FFF1D0;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    padding: 14px 0;
+    color: #FFF1D0;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.food-item span:last-child {
+    color: #E8AE55;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.country-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.country-container::-webkit-scrollbar-thumb {
+    background: #E8AE55;
+    border-radius: 10px;
+}
+
+.country-container::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.15);
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .country-card {
+        width: 280px;
+        min-width: 280px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+}
+footer {
+    width: 100%;
+    background-color: rgba(20, 15, 10, 0.95);
+    color: #E8AE55;
+    text-align: center;
+    padding: 15px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-top: 1px solid #E8AE55;
+}
