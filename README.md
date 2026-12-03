@@ -1036,10 +1036,13 @@ footer {
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-11-30 110506.png>)
-![alt text](<Screenshot 2026-11-30 110419.png>)
-![alt text](<Screenshot 2026-11-30 110534.png>)
-![alt text](<Screenshot 2026-11-30 110557.png>)
+![alt text](<aahara/aaharaapp/Screenshot 2026-11-30 110419.png>)
+![alt text](<aahara/aaharaapp/Screenshot 2026-11-30 110506.png>)
+
+![alt text](<aahara/aaharaapp/Screenshot 2026-11-30 110534.png>)
+
+![alt text](<aahara/aaharaapp/Screenshot 2026-11-30 110557.png>)
+
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
